@@ -1,0 +1,40 @@
+/* scheduler_fifo.c: PQSH FIFO Scheduler */
+
+#include "pqsh/utils.h"
+#include "pqsh/scheduler.h"
+
+#include <assert.h>
+#include "pqsh/timestamp.h"
+
+/**
+ * Schedule next process using fifo policy:
+ *
+ *  As long as we have less running processes than our number of CPUS and
+ *  there are waiting processes, then we should move a process from the
+ *  waiting queue to the running queue.
+ *
+ * @param   s       Scheduler structure
+ **/
+void scheduler_fifo(Scheduler *s) {
+    /* TODO: Implement FIFO Policy */
+    while(s->running.size < s->cores && s->waiting.size > 0)
+    {
+        Process *p = queue_pop(&s->waiting);
+         if (!p) break;
+
+        if (p->pid == 0) {
+            if (!process_start(p)) {
+                queue_push(&s->finished, p);
+                continue;
+            }
+    // process_start() already set start_time
+            s->total_response_time += (p->start_time - p->arrival_time);
+        } else {
+            (void)process_resume(p);
+        }
+
+        queue_push(&s->running, p);
+    }
+}
+
+/* vim: set expandtab sts=4 sw=4 ts=8 ft=c: */
