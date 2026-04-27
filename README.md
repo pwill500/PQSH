@@ -2,19 +2,6 @@
 
 This is [Project 01] of [CSE.30341.FA25].
 
-## Students
-
-- Patrick Williams (pwilli22@nd.edu)
-- Conner Meyer (cmeyer22@nd.edu)
-
-
-NOTE: WE ARE USING VS CODE LIVE SHARE
-ALL WORK WAS DONE TOGETHER BUT ONLY ON CMEYER22's FILE SERVER
-
-## Video
-
-[Reflection Video] https://drive.google.com/file/d/1XBx0EIcLcew3zqvDzDzO-YHlxp0KE-rw/view?usp=drive_link
-
 ## Brainstorming
 
 The following are questions that should help you in thinking about how to
@@ -72,13 +59,6 @@ approach implementing [Project 01].
 
 > Describe any known errors, bugs, or deviations from the requirements.
 Response time may have issues but it works better than before.
-
-## Acknowledgments
-
-> List anyone you collaborated with or received help from (including TAs, other
-students, and AI tools)
-Collaborated with Kaitlyn Dooley
-
 
 [Project 01]: https://pnutz.h4x0r.space/courses/cse.30341.fa25/project01.html
 [CSE.30341.FA25]: https://pnutz.h4x0r.space/courses/cse.30341.fa25/
